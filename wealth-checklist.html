@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The 10-Step Wealth-Building Checklist | WealthDelay</title>
+<meta name="description" content="A free, printable 10-step checklist for building wealth, with a calculator for each step and links to official sources.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://wealthdelay.com/wealth-checklist">
+<style>
+:root{--bg:#0b1020;--card:#121a33;--ink:#e6ebff;--dim:#9aa6c8;--acc:#86efac;--line:#25305a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px}
+.sub{color:var(--dim);margin:0 0 24px}
+.bar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.btn{background:var(--acc);color:#05220f;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;text-decoration:none;font-size:15px}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+ol{list-style:none;padding:0;margin:0;counter-reset:s}
+li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 16px 60px;margin-bottom:12px;position:relative;counter-increment:s}
+li::before{content:counter(s);position:absolute;left:16px;top:16px;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#05220f;font-weight:800;display:grid;place-items:center}
+li label{display:flex;gap:10px;align-items:flex-start;font-weight:700;font-size:17px;cursor:pointer}
+li input{margin-top:5px;width:18px;height:18px;accent-color:var(--acc);flex:none}
+li p{margin:6px 0 8px 28px;color:var(--dim)}
+li .links{margin-left:28px;font-size:14px}
+a{color:var(--acc)}
+.fine{color:var(--dim);font-size:13px;margin-top:28px}
+@media print{
+  :root{--bg:#fff;--card:#fff;--ink:#000;--dim:#333;--acc:#000;--line:#999}
+  .bar,.links{display:none}
+  li{break-inside:avoid}
+  li::before{color:#fff}
+}
+</style>
+</head>
+<body>
+<main>
+<h1>The 10-Step Wealth-Building Checklist</h1>
+<p class="sub">Work through it in order. Each step has a free calculator that shows what it is worth to you. Your ticks stay saved on this device.</p>
+<div class="bar">
+  <button class="btn" onclick="window.print()">Save as PDF / Print</button>
+  <a class="btn alt" href="/">Back to the simulator</a>
+</div>
+<ol id="list">
+  <li><label><input type="checkbox">Know your real take-home pay</label>
+    <p>Budget from what lands in your account after tax, not your salary.</p>
+    <div class="links"><a href="/paycheck-take-home-calculator">Take-home pay calculator</a></div></li>
+  <li><label><input type="checkbox">Build a starter emergency fund</label>
+    <p>Keep cash for surprise bills so they never go on a credit card.</p>
+    <div class="links"><a href="/emergency-fund-calculator">Emergency fund calculator</a> · <a href="https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/" rel="noopener" target="_blank">CFPB guide</a></div></li>
+  <li><label><input type="checkbox">Never leave an employer 401(k) match on the table</label>
+    <p>Contribute at least enough to get the full match, if your employer offers one.</p>
+    <div class="links"><a href="/401k-contribution-calculator">401(k) calculator</a> · <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits" rel="noopener" target="_blank">IRS contribution limits</a></div></li>
+  <li><label><input type="checkbox">Pay off high-interest debt</label>
+    <p>Pick a method (highest rate first, or smallest balance first) and stick to it.</p>
+    <div class="links"><a href="/debt-avalanche-vs-snowball">Avalanche vs snowball</a> · <a href="/credit-card-true-cost-calculator">True cost of card debt</a></div></li>
+  <li><label><input type="checkbox">Move idle savings somewhere that pays interest</label>
+    <p>Check that the bank is FDIC-insured before you move money.</p>
+    <div class="links"><a href="/cd-vs-high-yield-savings-calculator">CD vs high-yield savings</a> · <a href="https://www.fdic.gov/resources/deposit-insurance" rel="noopener" target="_blank">FDIC deposit insurance</a></div></li>
+  <li><label><input type="checkbox">Start investing early, even small</label>
+    <p>Time in the market does most of the work. See what waiting 10 years costs.</p>
+    <div class="links"><a href="/compound-interest-early-vs-late">Early vs late investing</a> · <a href="https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator" rel="noopener" target="_blank">SEC Investor.gov</a></div></li>
+  <li><label><input type="checkbox">Check the fees you pay on every fund</label>
+    <p>A small yearly fee compounds into a large lifetime cost.</p>
+    <div class="links"><a href="/investment-fee-drag-calculator">Fee drag calculator</a></div></li>
+  <li><label><input type="checkbox">Choose Roth or Traditional on purpose</label>
+    <p>Pay tax now or later, based on your tax rate today versus in retirement.</p>
+    <div class="links"><a href="/roth-vs-traditional-401k-calculator">Roth vs Traditional</a> · <a href="https://www.irs.gov/retirement-plans/roth-iras" rel="noopener" target="_blank">IRS on Roth IRAs</a></div></li>
+  <li><label><input type="checkbox">Stop lifestyle creep when your pay rises</label>
+    <p>Send part of every raise to savings before you get used to spending it.</p>
+    <div class="links"><a href="/lifestyle-inflation-calculator">Lifestyle inflation calculator</a> · <a href="/daily-habit-true-cost-calculator">True cost of a daily habit</a></div></li>
+  <li><label><input type="checkbox">Set your number and check it once a year</label>
+    <p>Know the target you are working toward and whether you are on track.</p>
+    <div class="links"><a href="/fire-number-calculator">FIRE number calculator</a> · <a href="https://www.ssa.gov/myaccount/" rel="noopener" target="_blank">Your Social Security statement (SSA)</a></div></li>
+</ol>
+<p class="fine">Educational only, not financial advice. Contribution limits and rules change each year: check the official sources linked above. See our <a href="/disclaimer">disclaimer</a>.</p>
+</main>
+<script>
+(function(){
+  var boxes=document.querySelectorAll('#list input'), k='wd_checklist';
+  var saved=[]; try{saved=JSON.parse(localStorage.getItem(k)||'[]')}catch(e){}
+  boxes.forEach(function(b,i){
+    b.checked=!!saved[i];
+    b.addEventListener('change',function(){
+      var s=[].map.call(boxes,function(x){return x.checked});
+      try{localStorage.setItem(k,JSON.stringify(s))}catch(e){}
+    });
+  });
+})();
+</script>
+</body>
+</html>

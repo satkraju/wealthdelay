@@ -1363,7 +1363,7 @@ function handleEmailSub(e, form) {
   })
   .then(r => {
     if (r.ok) {
-      form.innerHTML = '<div style="color:#86efac;font-weight:600;text-align:center;padding:8px 0">✓ Got it! Results saved.</div>';
+      form.innerHTML = '<div style="color:#86efac;font-weight:600;text-align:center;padding:8px 0">✓ Got it! <a href="/wealth-checklist" style="color:#86efac">Open your free wealth-building checklist →</a></div>';
       gtag('event', 'email_capture', { scenario: scenario });
     } else {
       const btn = form.querySelector('.email-sub-btn');

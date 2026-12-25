@@ -7,6 +7,19 @@
 
   var CIRC = 2 * Math.PI * 46; // SVG arc circumference (r=46)
 
+  /* ─── What the page's headline number means ─────────────────── */
+  // Money built or saved: shown as a benefit, not a cost
+  var GAIN = ['401k-contribution-calculator', 'compound-interest-early-vs-late', 'index-fund-vs-stock-picking',
+    'mortgage-overpayment-calculator', 'rent-vs-buy-calculator', 'retirement-wealth-estimator',
+    'salary-negotiation-calculator', 'side-hustle-investment-value'];
+  // Headline is a target, a rate or a time, so a score would be meaningless
+  var NO_SCORE = ['debt-avalanche-vs-snowball', 'fire-number-calculator', 'gym-membership-roi-calculator',
+    'how-long-will-savings-last', 'inflation-savings-erosion-calculator', 'net-worth-target-calculator',
+    'true-hourly-rate-calculator'];
+  var PAGE = location.pathname.split('/').pop().replace(/\.html$/, '');
+  var isGain = GAIN.indexOf(PAGE) > -1;
+  if (NO_SCORE.indexOf(PAGE) > -1) return;
+
   /* ─── Score Calculation ──────────────────────────────────────── */
   function calcScore(fv) {
     if (!fv || fv <= 0) return 0;
@@ -14,15 +27,27 @@
     return Math.min(10, Math.max(0.5, parseFloat(raw.toFixed(1))));
   }
 
+  // color: text on the white page. card: brighter shade for the dark share image
   function scoreTheme(s) {
-    if (s >= 9) return { label: 'Severe',     color: '#D70015', bg: '#fff1f0' };
-    if (s >= 7) return { label: 'High',        color: '#C2410C', bg: '#fff7ed' };
-    if (s >= 5) return { label: 'Significant', color: '#B45309', bg: '#fffbeb' };
-    if (s >= 3) return { label: 'Moderate',    color: '#A85507', bg: '#fefce8' };
-    return       { label: 'Low',             color: '#14793A', bg: '#f0fdf4' };
+    if (isGain) {
+      var label = s >= 9 ? 'Very high' : s >= 7 ? 'High' : s >= 5 ? 'Significant' : s >= 3 ? 'Moderate' : 'Low';
+      return { label: label, color: '#14793A', bg: '#f0fdf4', card: '#4ade80' };
+    }
+    if (s >= 9) return { label: 'Severe',     color: '#D70015', bg: '#fff1f0', card: '#ff6961' };
+    if (s >= 7) return { label: 'High',        color: '#C2410C', bg: '#fff7ed', card: '#ff8a3d' };
+    if (s >= 5) return { label: 'Significant', color: '#B45309', bg: '#fffbeb', card: '#ffa726' };
+    if (s >= 3) return { label: 'Moderate',    color: '#A85507', bg: '#fefce8', card: '#f5b041' };
+    return       { label: 'Low',             color: '#14793A', bg: '#f0fdf4', card: '#4ade80' };
   }
 
   function scoreDesc(s) {
+    if (isGain) {
+      if (s >= 9) return 'A very large boost to your long-term wealth. One of the highest-impact choices you can make.';
+      if (s >= 7) return 'A large boost to your long-term wealth.';
+      if (s >= 5) return 'A meaningful boost to your long-term wealth.';
+      if (s >= 3) return 'A moderate boost that compounds quietly over time.';
+      return 'A small boost. Other choices may matter more.';
+    }
     if (s >= 9) return 'A severe drag on your financial freedom. One of the highest-impact changes you can make.';
     if (s >= 7) return 'A significant drag on your wealth. Small changes here produce major long-term gains.';
     if (s >= 5) return 'A meaningful drag on your wealth. Worth optimizing as part of your financial strategy.';
@@ -235,7 +260,7 @@
     if (twBtn) {
       twBtn.disabled = false;
       twBtn.onclick = function () {
-        var txt = 'My ' + habit + ' result: ' + fmtFV(fv) + ' in lifetime wealth 🤯\n\nCalculate your wealth delay:';
+        var txt = 'My ' + habit + ' result: ' + fmtFV(fv) + (isGain ? ' in long-term wealth' : ' in lifetime wealth lost') + ' 🤯\n\nCalculate your wealth delay:';
         window.open(
           'https://twitter.com/intent/tweet?text=' + encodeURIComponent(txt) + '&url=' + encodeURIComponent('https://wealthdelay.com'),
           '_blank', 'width=550,height=420'
@@ -269,8 +294,8 @@
 
     // Left accent stripe
     var stripe = c.createLinearGradient(0, 0, 0, H);
-    stripe.addColorStop(0, theme.color);
-    stripe.addColorStop(0.7, theme.color + '44');
+    stripe.addColorStop(0, theme.card);
+    stripe.addColorStop(0.7, theme.card + '44');
     stripe.addColorStop(1, 'transparent');
     c.fillStyle = stripe;
     c.fillRect(0, 0, 6, H);
@@ -280,7 +305,7 @@
     c.beginPath(); c.arc(cx, cy, R, 0, Math.PI * 2);
     c.strokeStyle = 'rgba(255,255,255,0.07)'; c.lineWidth = 18; c.stroke();
     c.beginPath(); c.arc(cx, cy, R, -Math.PI / 2, -Math.PI / 2 + (score / 10) * Math.PI * 2);
-    c.strokeStyle = theme.color; c.lineWidth = 18; c.lineCap = 'round'; c.stroke();
+    c.strokeStyle = theme.card; c.lineWidth = 18; c.lineCap = 'round'; c.stroke();
 
     c.fillStyle = '#ffffff';
     c.font = '800 108px -apple-system,system-ui,sans-serif';
@@ -291,7 +316,7 @@
     c.font = '600 28px -apple-system,system-ui,sans-serif';
     c.fillText('/10', cx, cy + 64);
 
-    c.fillStyle = theme.color;
+    c.fillStyle = theme.card;
     c.font = '700 20px -apple-system,system-ui,sans-serif';
     c.fillText(theme.label.toUpperCase(), cx, cy + 110);
 
@@ -300,7 +325,7 @@
 
     // Logo
     c.font = '800 30px -apple-system,system-ui,sans-serif';
-    c.fillStyle = '#14793A';
+    c.fillStyle = '#4ade80';
     c.fillText('Wealth', 80, 72);
     var ww = c.measureText('Wealth').width;
     c.fillStyle = 'rgba(255,255,255,0.9)';
@@ -324,7 +349,7 @@
 
     c.fillStyle = 'rgba(255,255,255,0.38)';
     c.font = '500 20px -apple-system,system-ui,sans-serif';
-    c.fillText('in lifetime wealth lost', 80, 374);
+    c.fillText(isGain ? 'in long-term wealth' : 'in lifetime wealth lost', 80, 374);
 
     // Divider
     c.strokeStyle = 'rgba(255,255,255,0.09)'; c.lineWidth = 1;
@@ -333,7 +358,7 @@
     // CTA
     c.fillStyle = 'rgba(255,255,255,0.3)';
     c.font = '500 17px -apple-system,system-ui,sans-serif';
-    c.fillText('See your hidden wealth cost at', 80, 464);
+    c.fillText(isGain ? 'Run your own numbers at' : 'See your hidden wealth cost at', 80, 464);
     c.fillStyle = '#4ade80';
     c.font = '700 17px -apple-system,system-ui,sans-serif';
     c.fillText('wealthdelay.com', 80, 492);

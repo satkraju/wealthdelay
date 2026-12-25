@@ -4,7 +4,7 @@
   .ft-col a, .ft-links a, .footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
   .ft-col a { display: flex; margin-bottom: 0; }
   .nav-cta, .tab, .share-btn, #wds-dl, #wds-tw, .tf-btn, .phi-link,
-  .email-inp, .email-sub-btn, .pdf-buy-btn { min-height: 44px; }
+  .email-inp, .email-sub-btn, .pdf-buy-btn, .copy-btn { min-height: 44px; }
   .phi-link { display: inline-flex; align-items: center; }
   .nav-cta { display: inline-flex; align-items: center; }
   #wds-tw { margin: 8px 0 0 !important; }

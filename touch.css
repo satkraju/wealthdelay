@@ -1,0 +1,23 @@
+/* Phone and tablet tap targets, shared by every page. Loaded last so it wins over page styles. */
+@media (max-width: 768px) {
+  .logo, .nav-logo, .nav-back, .nav-articles, .btn-ghost,
+  .ft-col a, .ft-links a, .footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
+  .ft-col a { display: flex; margin-bottom: 0; }
+  .nav-cta, .tab, .share-btn, #wds-dl, #wds-tw, .tf-btn, .phi-link,
+  .email-inp, .email-sub-btn, .pdf-buy-btn { min-height: 44px; }
+  .phi-link { display: inline-flex; align-items: center; }
+  .nav-cta { display: inline-flex; align-items: center; }
+  #wds-tw { margin: 8px 0 0 !important; }
+  .tab { display: flex; align-items: center; justify-content: center; }
+  select.inp, input.inp { min-height: 44px; font-size: 16px; }
+  .field-val { padding: 6px 12px; }
+  /* 4px track stays thin; the area you can grab is 44px tall */
+  input[type=range] { box-sizing: content-box; padding: 20px 0; margin: -14px 0; background-clip: content-box !important; }
+}
+@media (max-width: 480px) {
+  nav { padding-left: 14px; padding-right: 14px; }
+  .nav-r { gap: 12px; }
+  .nav-cta { padding: 0 14px; font-size: 13px; }
+  .nav-cta-long { display: none; }
+}
+@media (max-width: 340px) { .nav-articles { display: none !important; } }

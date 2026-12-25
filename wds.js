@@ -15,18 +15,17 @@
   }
 
   function scoreTheme(s) {
-    if (s >= 9) return { label: 'Severe',     color: '#ff3b30', bg: '#fff1f0' };
-    if (s >= 7) return { label: 'High',        color: '#ff6b00', bg: '#fff7ed' };
-    if (s >= 5) return { label: 'Significant', color: '#ff9500', bg: '#fffbeb' };
-    if (s >= 3) return { label: 'Moderate',    color: '#d97706', bg: '#fefce8' };
-    return       { label: 'Low',             color: '#16a34a', bg: '#f0fdf4' };
+    if (s >= 9) return { label: 'Severe',     color: '#D70015', bg: '#fff1f0' };
+    if (s >= 7) return { label: 'High',        color: '#C2410C', bg: '#fff7ed' };
+    if (s >= 5) return { label: 'Significant', color: '#B45309', bg: '#fffbeb' };
+    if (s >= 3) return { label: 'Moderate',    color: '#A85507', bg: '#fefce8' };
+    return       { label: 'Low',             color: '#14793A', bg: '#f0fdf4' };
   }
 
-  function scoreDesc(s, habit) {
-    var h = habit || 'This habit';
-    if (s >= 9) return h + ' is severely delaying your financial freedom. One of the highest-impact changes you can make.';
-    if (s >= 7) return h + ' causes significant wealth delay. Small changes here produce major long-term gains.';
-    if (s >= 5) return 'A meaningful drag on your wealth. Worth optimising as part of your financial strategy.';
+  function scoreDesc(s) {
+    if (s >= 9) return 'A severe drag on your financial freedom. One of the highest-impact changes you can make.';
+    if (s >= 7) return 'A significant drag on your wealth. Small changes here produce major long-term gains.';
+    if (s >= 5) return 'A meaningful drag on your wealth. Worth optimizing as part of your financial strategy.';
     if (s >= 3) return 'Moderate impact. Conscious choices here compound quietly over time.';
     return 'Relatively low financial impact. Focus energy on higher-score habits first.';
   }
@@ -57,22 +56,22 @@
       '#wds-root{background:#fff;border-radius:18px;box-shadow:0 8px 32px rgba(0,0,0,.08),0 2px 8px rgba(0,0,0,.04);border:1px solid rgba(0,0,0,.08);overflow:hidden;}',
       '#wds-head{padding:14px 20px;border-bottom:1px solid rgba(0,0,0,.08);display:flex;align-items:center;justify-content:space-between;}',
       '#wds-head-title{font-size:13px;font-weight:600;color:#3d3d3f;letter-spacing:-.01em;}',
-      '#wds-tm{font-size:10px;font-weight:700;color:#aeaeb2;letter-spacing:.06em;}',
+      '#wds-tm{font-size:10px;font-weight:700;color:#6e6e73;letter-spacing:.06em;}',
       '#wds-body{padding:20px;display:grid;grid-template-columns:130px 1fr;gap:20px;align-items:center;}',
       '@media(max-width:480px){#wds-body{grid-template-columns:1fr;}}',
       '#wds-ring-wrap{position:relative;width:120px;height:120px;}',
       '#wds-ring-wrap svg{width:120px;height:120px;display:block;}',
       '#wds-ring-inner{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;}',
       '#wds-num{font-size:32px;font-weight:800;letter-spacing:-.06em;line-height:1;font-variant-numeric:tabular-nums;transition:color .4s;}',
-      '#wds-denom{font-size:12px;color:#aeaeb2;font-weight:600;margin-top:1px;}',
+      '#wds-denom{font-size:12px;color:#6e6e73;font-weight:600;margin-top:1px;}',
       '#wds-badge{display:inline-flex;align-items:center;font-size:11px;font-weight:700;letter-spacing:.04em;padding:3px 10px;border-radius:99px;border:1px solid transparent;text-transform:uppercase;margin-bottom:8px;transition:all .4s;}',
       '#wds-desc{font-size:13px;color:#6e6e73;line-height:1.6;letter-spacing:-.005em;margin-bottom:14px;}',
-      '#wds-dl{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:#fff;background:#16a34a;border:none;border-radius:9px;padding:9px 16px;cursor:pointer;font-family:inherit;letter-spacing:-.01em;transition:all .15s;}',
+      '#wds-dl{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:#fff;background:#14793A;border:none;border-radius:9px;padding:9px 16px;cursor:pointer;font-family:inherit;letter-spacing:-.01em;transition:all .15s;}',
       '#wds-dl:hover:not(:disabled){background:#14532d;transform:translateY(-1px);}',
-      '#wds-dl:disabled{background:#aeaeb2;cursor:default;transform:none;}',
+      '#wds-dl:disabled{background:#6e6e73;cursor:default;transform:none;}',
       '#wds-tw{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:#fff;background:#000;border:none;border-radius:9px;padding:9px 16px;cursor:pointer;font-family:inherit;letter-spacing:-.01em;transition:all .15s;margin-left:8px;}',
       '#wds-tw:hover:not(:disabled){background:#1a1a1a;transform:translateY(-1px);}',
-      '#wds-tw:disabled{background:#aeaeb2;cursor:default;transform:none;}',
+      '#wds-tw:disabled{background:#6e6e73;cursor:default;transform:none;}',
     ];
     s.textContent = rules.join('');
     document.head.appendChild(s);
@@ -117,7 +116,7 @@
     arcCircle.id = 'wds-arc';
     arcCircle.setAttribute('cx', '50'); arcCircle.setAttribute('cy', '50');
     arcCircle.setAttribute('r', '46'); arcCircle.setAttribute('fill', 'none');
-    arcCircle.setAttribute('stroke', '#16a34a'); arcCircle.setAttribute('stroke-width', '7');
+    arcCircle.setAttribute('stroke', '#14793A'); arcCircle.setAttribute('stroke-width', '7');
     arcCircle.setAttribute('stroke-linecap', 'round');
     arcCircle.setAttribute('stroke-dasharray', CIRC.toFixed(1));
     arcCircle.setAttribute('stroke-dashoffset', CIRC.toFixed(1));
@@ -227,7 +226,7 @@
       badge.style.background = theme.bg;
       badge.style.borderColor = theme.color + '55';
     }
-    if (desc) desc.textContent = scoreDesc(score, habit);
+    if (desc) desc.textContent = scoreDesc(score);
     if (dlBtn) {
       dlBtn.disabled = false;
       dlBtn.onclick = function () { drawCard(fv, score, habit, theme); };
@@ -236,7 +235,7 @@
     if (twBtn) {
       twBtn.disabled = false;
       twBtn.onclick = function () {
-        var txt = (habit || 'This habit') + ' is costing me ' + fmtFV(fv) + ' in lifetime wealth 🤯\n\nCalculate your wealth delay:';
+        var txt = 'My ' + habit + ' result: ' + fmtFV(fv) + ' in lifetime wealth 🤯\n\nCalculate your wealth delay:';
         window.open(
           'https://twitter.com/intent/tweet?text=' + encodeURIComponent(txt) + '&url=' + encodeURIComponent('https://wealthdelay.com'),
           '_blank', 'width=550,height=420'
@@ -301,7 +300,7 @@
 
     // Logo
     c.font = '800 30px -apple-system,system-ui,sans-serif';
-    c.fillStyle = '#16a34a';
+    c.fillStyle = '#14793A';
     c.fillText('Wealth', 80, 72);
     var ww = c.measureText('Wealth').width;
     c.fillStyle = 'rgba(255,255,255,0.9)';
@@ -335,7 +334,7 @@
     c.fillStyle = 'rgba(255,255,255,0.3)';
     c.font = '500 17px -apple-system,system-ui,sans-serif';
     c.fillText('See your hidden wealth cost at', 80, 464);
-    c.fillStyle = '#16a34a';
+    c.fillStyle = '#4ade80';
     c.font = '700 17px -apple-system,system-ui,sans-serif';
     c.fillText('wealthdelay.com', 80, 492);
 
@@ -353,8 +352,8 @@
 
   /* ─── MutationObserver hook ──────────────────────────────────── */
   function getLabel() {
-    var h1 = document.querySelector('.tool-h1');
-    return h1 ? h1.textContent.replace(/[^\w\s$.,\-']/g, '').trim().substring(0, 44) : 'This Habit';
+    // Page title up to the first separator, e.g. "Car Loan Cost Calculator"
+    return document.title.split(/\s[—|]\s|:\s/)[0].trim() || 'Wealth Delay calculator';
   }
 
   function hookHero() {

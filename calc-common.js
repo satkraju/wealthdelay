@@ -41,14 +41,14 @@ function syncSlider(id, val, pre, suf, comma, abbrev) {
   const s = document.getElementById('s-' + id);
   if (s) {
     const p = ((s.value - s.min) / (s.max - s.min)) * 100;
-    s.style.background = `linear-gradient(to right,#16A34A 0%,#16A34A ${p}%,#EFE8D8 ${p}%,#EFE8D8 100%)`;
+    s.style.background = `linear-gradient(to right,#14793A 0%,#14793A ${p}%,#EFE8D8 ${p}%,#EFE8D8 100%)`;
   }
 }
 
 function initSliders() {
   document.querySelectorAll('input[type=range]').forEach(s => {
     const p = ((s.value - s.min) / (s.max - s.min)) * 100;
-    s.style.background = `linear-gradient(to right,#16A34A 0%,#16A34A ${p}%,#EFE8D8 ${p}%,#EFE8D8 100%)`;
+    s.style.background = `linear-gradient(to right,#14793A 0%,#14793A ${p}%,#EFE8D8 ${p}%,#EFE8D8 100%)`;
   });
 }
 

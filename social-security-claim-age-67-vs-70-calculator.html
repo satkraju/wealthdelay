@@ -31,7 +31,7 @@
 :root{
   --ink:#1a1a1a;--ink2:#3d3d3f;--ink3:#6e6e73;
   --bg:#FDFAF5;--white:#ffffff;
-  --green:#16A34A;--green-light:#F0FDF4;--green-mid:#BBF7D0;
+  --green:#14793A;--green-light:#F0FDF4;--green-mid:#BBF7D0;
   --border:rgba(0,0,0,0.08);
   --font:'Plus Jakarta Sans',system-ui,sans-serif;
   --shadow:0 8px 32px rgba(0,0,0,.08),0 2px 8px rgba(0,0,0,.04);
@@ -43,10 +43,10 @@ body{font-family:var(--font);background:var(--bg);color:var(--ink);font-size:17p
 nav{position:sticky;top:0;z-index:200;height:62px;background:rgba(253,250,245,.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 28px;}
 .nav-left{display:flex;align-items:center;gap:16px;}
 .nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;}
-.logo-icon{width:34px;height:34px;background:#16A34A;border-radius:9px;display:grid;place-items:center;flex-shrink:0;box-shadow:0 2px 8px rgba(22,163,74,.28);}
+.logo-icon{width:34px;height:34px;background:#14793A;border-radius:9px;display:grid;place-items:center;flex-shrink:0;box-shadow:0 2px 8px rgba(22,163,74,.28);}
 .logo-name{font-size:18px;font-weight:800;color:#1a1a1a;letter-spacing:-.03em;line-height:1;}
-.logo-name em{color:#16A34A;font-style:normal;}
-.nav-back{font-size:13px;font-weight:600;color:#16A34A;text-decoration:none;transition:opacity .15s;}
+.logo-name em{color:#14793A;font-style:normal;}
+.nav-back{font-size:13px;font-weight:600;color:#14793A;text-decoration:none;transition:opacity .15s;}
 .nav-back:hover{opacity:.75;}
 .page-wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px}
 .page-eyebrow{display:inline-block;font-size:12px;font-weight:700;color:var(--green);background:var(--green-light);border:1px solid var(--green-mid);padding:4px 12px;border-radius:99px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:20px}
@@ -60,14 +60,15 @@ nav{position:sticky;top:0;z-index:200;height:62px;background:rgba(253,250,245,.9
 .cta-box{background:var(--green-light);border:2px solid var(--green-mid);border-radius:var(--radius-sm);padding:24px 28px;margin:32px 0;text-align:center}
 .cta-box p{margin:0 0 16px;color:var(--ink);font-weight:600;font-size:16px}
 .cta-btn{display:inline-block;background:var(--green);color:#fff;font-family:var(--font);font-size:15px;font-weight:700;padding:12px 28px;border-radius:99px;text-decoration:none;transition:background .15s}
-.cta-btn:hover{background:#15803d}
+.cta-btn:hover{background:#14793A}
 footer{background:#111827;border-top:1px solid rgba(255,255,255,.06);padding:40px 28px 28px;}
-.ft-bottom{max-width:1080px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:12px;color:#4B5563;font-weight:500;}
+.ft-bottom{max-width:1080px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:12px;color:#9CA3AF;font-weight:500;}
 .ft-links{display:flex;gap:18px;}
-.ft-links a{color:#4B5563;text-decoration:none;font-size:12px;font-weight:500;transition:color .12s;}
-.ft-links a:hover{color:#16A34A;}
+.ft-links a{color:#9CA3AF;text-decoration:none;font-size:12px;font-weight:500;transition:color .12s;}
+.ft-links a:hover{color:#14793A;}
 @media(max-width:600px){.page-wrap{padding:36px 20px 60px}.ft-bottom{flex-direction:column;align-items:flex-start;}}
 </style>
+<link rel="stylesheet" href="/touch.css">
 </head>
 <body>
 <nav>
@@ -130,9 +131,9 @@ footer{background:#111827;border-top:1px solid rgba(255,255,255,.06);padding:40p
   <section style="margin:40px 0 0;padding:24px;background:#fff;border:1px solid rgba(0,0,0,0.08);border-radius:14px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;">
     <h3 style="font-size:13px;font-weight:700;color:#1d1d1f;text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px;">Sources &amp; Methodology</h3>
     <ul style="list-style:none;padding:0;margin:0;font-size:14px;line-height:1.7;color:#3d3d3f;">
-      <li style="padding:8px 0;border-bottom:1px solid rgba(0,0,0,0.05);">Social Security Administration, <em>Delayed Retirement Credits &amp; Benefit Calculation</em>. <a href="https://www.ssa.gov/benefits/retirement/planner/delayret.html" target="_blank" rel="noopener" style="color:#16A34A;text-decoration:none;font-weight:600;">SSA &rarr;</a></li>
-      <li style="padding:8px 0;border-bottom:1px solid rgba(0,0,0,0.05);">CDC, <em>National Vital Statistics &mdash; Life Expectancy by Age, Sex, Race</em>. <a href="https://www.cdc.gov/nchs/products/life_tables.htm" target="_blank" rel="noopener" style="color:#16A34A;text-decoration:none;font-weight:600;">Life tables &rarr;</a></li>
-      <li style="padding:8px 0;">Society of Actuaries, <em>Mortality Improvement &amp; Annuity Pricing data</em>. <a href="https://www.soa.org/resources/research-reports/" target="_blank" rel="noopener" style="color:#16A34A;text-decoration:none;font-weight:600;">SOA research &rarr;</a></li>
+      <li style="padding:8px 0;border-bottom:1px solid rgba(0,0,0,0.05);">Social Security Administration, <em>Delayed Retirement Credits &amp; Benefit Calculation</em>. <a href="https://www.ssa.gov/benefits/retirement/planner/delayret.html" target="_blank" rel="noopener" style="color:#14793A;text-decoration:none;font-weight:600;">SSA &rarr;</a></li>
+      <li style="padding:8px 0;border-bottom:1px solid rgba(0,0,0,0.05);">CDC, <em>National Vital Statistics &mdash; Life Expectancy by Age, Sex, Race</em>. <a href="https://www.cdc.gov/nchs/products/life_tables.htm" target="_blank" rel="noopener" style="color:#14793A;text-decoration:none;font-weight:600;">Life tables &rarr;</a></li>
+      <li style="padding:8px 0;">Society of Actuaries, <em>Mortality Improvement &amp; Annuity Pricing data</em>. <a href="https://www.soa.org/resources/research-reports/" target="_blank" rel="noopener" style="color:#14793A;text-decoration:none;font-weight:600;">SOA research &rarr;</a></li>
     </ul>
     <p style="font-size:12px;color:#6e6e73;margin:14px 0 0;line-height:1.55;"><strong>Methodology:</strong> Break-even age = (cumulative benefit gap at start) &divide; (monthly benefit difference). Full-retirement-age benefit assumes 100% PIA at age 67; delayed retirement credits accrue 8% per year up to age 70. Opportunity-cost numbers use a 6% portfolio return for parallel comparison.</p>
   </section>

@@ -60,9 +60,9 @@
 <div class="workspace">
   <div><div class="card"><div class="card-head"><div class="card-title">Your Numbers</div><div class="live-badge">Live</div></div><div class="card-body">
     <div class="section-label">Your SAI</div>
-    <div class="field"><label>Student Aid Index (SAI) <span class="field-val" id="v-sai">5000</span></label><input type="range" id="s-sai" min="-1500" max="60000" step="500" value="5000" aria-label="Student Aid Index" oninput="syncSlider('sai',this.value,'','',true,false);calc()"><div class="field-hint">Find this on your FAFSA Submission Summary or at studentaid.gov</div></div>
+    <div class="field"><label>Student Aid Index (SAI) <span class="field-val" id="v-sai">5000</span></label><input type="range" id="s-sai" min="-1500" max="60000" step="500" value="5000" aria aria-label="Student Aid Index (SAI)"-label="Student Aid Index" oninput="syncSlider('sai',this.value,'','',true,false);calc()"><div class="field-hint">Find this on your FAFSA Submission Summary or at studentaid.gov</div></div>
     <div class="section-label">The School</div>
-    <div class="field"><label>School's total cost of attendance (COA) <span class="field-val" id="v-coa">35000</span></label><input type="range" id="s-coa" min="5000" max="90000" step="1000" value="35000" aria-label="Cost of attendance" oninput="syncSlider('coa',this.value,'$','/yr',true,true);calc()"><div class="field-hint">Tuition + fees + room/board + books — find this on the school's Net Price Calculator</div></div>
+    <div class="field"><label>School's total cost of attendance (COA) <span class="field-val" id="v-coa">35000</span></label><input type="range" id="s-coa" min="5000" max="90000" step="1000" value="35000" aria aria-label="School&#x27;s total cost of attendance (COA)"-label="Cost of attendance" oninput="syncSlider('coa',this.value,'$','/yr',true,true);calc()"><div class="field-hint">Tuition + fees + room/board + books — find this on the school's Net Price Calculator</div></div>
   </div></div></div>
   <div class="results">
     <div class="metric-hero">

@@ -73,12 +73,12 @@
 <div class="workspace">
   <div><div class="card"><div class="card-head"><div class="card-title">Your Details</div><div class="live-badge">Live</div></div><div class="card-body">
     <div class="section-label">Basics</div>
-    <div class="field"><label>Student full name</label><input type="text" class="inp" id="f-name" placeholder="e.g. Jordan Smith" oninput="generate()"></div>
-    <div class="field"><label>School name</label><input type="text" class="inp" id="f-school" placeholder="e.g. State University" oninput="generate()"></div>
-    <div class="field"><label>Academic year</label><input type="text" class="inp" id="f-year" placeholder="e.g. 2026&ndash;2027" oninput="generate()"></div>
+    <div class="field"><label>Student full name</label><input type="text" class="inp" id="f-name" aria-label="Student full name" placeholder="e.g. Jordan Smith" oninput="generate()"></div>
+    <div class="field"><label>School name</label><input type="text" class="inp" id="f-school" aria-label="School name" placeholder="e.g. State University" oninput="generate()"></div>
+    <div class="field"><label>Academic year</label><input type="text" class="inp" id="f-year" aria-label="Academic year" placeholder="e.g. 2026&ndash;2027" oninput="generate()"></div>
     <div class="section-label">Why You're Appealing</div>
     <div class="field"><label>Primary reason</label>
-      <select class="inp" id="f-reason" onchange="generate()">
+      <select class="inp" id="f-reason" aria-label="Primary reason" onchange="generate()">
         <option value="income">Job loss or significant income reduction</option>
         <option value="medical">Unreimbursed medical/dental expenses</option>
         <option value="family">Divorce, death, or change in household</option>
@@ -86,16 +86,16 @@
         <option value="other">Other special circumstance</option>
       </select>
     </div>
-    <div class="field"><label>Details (be specific — dates, amounts, what changed)</label><textarea class="fal-textarea" id="f-details" placeholder="e.g. My father was laid off from his job at [Company] on March 1, 2026, reducing our household income by approximately $45,000/year." oninput="generate()"></textarea></div>
+    <div class="field"><label>Details (be specific — dates, amounts, what changed)</label><textarea class="fal-textarea" id="f-details" aria-label="Details (be specific — dates, amounts, what changed)" placeholder="e.g. My father was laid off from his job at [Company] on March 1, 2026, reducing our household income by approximately $45,000/year." oninput="generate()"></textarea></div>
     <div class="field" id="f-competing-wrap" style="display:none;">
-      <label>Competing offer (school + amount)</label><input type="text" class="inp" id="f-competing" placeholder="e.g. Comparable University offered $8,000/yr more in grant aid" oninput="generate()">
+      <label>Competing offer (school + amount)</label><input type="text" class="inp" id="f-competing" aria-label="Competing offer (school + amount)" placeholder="e.g. Comparable University offered $8,000/yr more in grant aid" oninput="generate()">
     </div>
   </div></div></div>
   <div class="results">
     <div class="card">
       <div class="card-head"><div class="card-title">Your Draft Letter</div></div>
       <div class="card-body">
-        <textarea class="fal-letter" id="r-letter" readonly></textarea>
+        <textarea class="fal-letter" id="r-letter" aria-label="Your draft letter" readonly></textarea>
         <div style="margin-top:14px;text-align:center;"><button class="fal-copy-btn" id="r-copy-btn" onclick="copyLetter()">&#128203; Copy Letter</button></div>
       </div>
     </div>

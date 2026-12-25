@@ -60,11 +60,11 @@
 <div class="workspace">
   <div><div class="card"><div class="card-head"><div class="card-title">Your Parameters</div><div class="live-badge">Live</div></div><div class="card-body">
     <div class="section-label">Contribution</div>
-    <div class="field"><label>Annual HSA contribution <span class="field-val" id="v-contrib">$4300/yr</span></label><input type="range" id="s-contrib" min="500" max="9550" step="100" value="4300" aria-label="Annual HSA contribution" oninput="syncSlider('contrib',this.value,'$','/yr',true,false);calc()"></div>
-    <div class="field"><label>Your marginal tax rate <span class="field-val" id="v-tax">24%</span></label><input type="range" id="s-tax" min="10" max="40" step="1" value="24" aria-label="Marginal tax rate" oninput="syncSlider('tax',this.value,'','%',false,false);calc()"></div>
+    <div class="field"><label>Annual HSA contribution <span class="field-val" id="v-contrib">$4300/yr</span></label><input type="range" id="s-contrib" min="500" max="9550" step="100" value="4300" aria aria-label="Annual HSA contribution"-label="Annual HSA contribution" oninput="syncSlider('contrib',this.value,'$','/yr',true,false);calc()"></div>
+    <div class="field"><label>Your marginal tax rate <span class="field-val" id="v-tax">24%</span></label><input type="range" id="s-tax" min="10" max="40" step="1" value="24" aria aria-label="Your marginal tax rate"-label="Marginal tax rate" oninput="syncSlider('tax',this.value,'','%',false,false);calc()"></div>
     <div class="section-label">Time &amp; Growth</div>
-    <div class="field"><label>Years until you need the money <span class="field-val" id="v-years">20</span></label><input type="range" id="s-years" min="1" max="40" step="1" value="20" aria-label="Years invested" oninput="syncSlider('years',this.value,'','',false,false);calc()"></div>
-    <div class="field"><label>Annual return if invested <span class="field-val" id="v-r">7%</span></label><input type="range" id="s-r" min="0" max="12" step="0.5" value="7" aria-label="Annual return" oninput="syncSlider('r',this.value,'','%',false,false);calc()"></div>
+    <div class="field"><label>Years until you need the money <span class="field-val" id="v-years">20</span></label><input type="range" id="s-years" min="1" max="40" step="1" value="20" aria aria-label="Years until you need the money"-label="Years invested" oninput="syncSlider('years',this.value,'','',false,false);calc()"></div>
+    <div class="field"><label>Annual return if invested <span class="field-val" id="v-r">7%</span></label><input type="range" id="s-r" min="0" max="12" step="0.5" value="7" aria aria-label="Annual return if invested"-label="Annual return" oninput="syncSlider('r',this.value,'','%',false,false);calc()"></div>
   </div></div></div>
   <div class="results">
     <div class="metric-hero">

@@ -60,8 +60,8 @@
 <div class="workspace">
   <div><div class="card"><div class="card-head"><div class="card-title">Your Parameters</div><div class="live-badge">Live</div></div><div class="card-body">
     <div class="section-label">Account</div>
-    <div class="field"><label>Account balance (prior Dec 31) <span class="field-val" id="v-balance">$500000</span></label><input type="range" id="s-balance" min="10000" max="3000000" step="5000" value="500000" aria-label="Account balance" oninput="syncSlider('balance',this.value,'$','',true,true);calc()"></div>
-    <div class="field"><label>Your age this year <span class="field-val" id="v-age">73</span></label><input type="range" id="s-age" min="73" max="100" step="1" value="73" aria-label="Your age" oninput="syncSlider('age',this.value,'','',false,false);calc()"><div class="field-hint">RMD age is 73 for 2023–2032, rising to 75 in 2033 (SECURE 2.0)</div></div>
+    <div class="field"><label>Account balance (prior Dec 31) <span class="field-val" id="v-balance">$500000</span></label><input type="range" id="s-balance" min="10000" max="3000000" step="5000" value="500000" aria aria-label="Account balance (prior Dec 31)"-label="Account balance" oninput="syncSlider('balance',this.value,'$','',true,true);calc()"></div>
+    <div class="field"><label>Your age this year <span class="field-val" id="v-age">73</span></label><input type="range" id="s-age" min="73" max="100" step="1" value="73" aria aria-label="Your age this year"-label="Your age" oninput="syncSlider('age',this.value,'','',false,false);calc()"><div class="field-hint">RMD age is 73 for 2023–2032, rising to 75 in 2033 (SECURE 2.0)</div></div>
   </div></div></div>
   <div class="results">
     <div class="metric-hero">

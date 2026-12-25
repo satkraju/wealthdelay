@@ -60,10 +60,10 @@
 <div class="workspace">
   <div><div class="card"><div class="card-head"><div class="card-title">Your Parameters</div><div class="live-badge">Live</div></div><div class="card-body">
     <div class="section-label">Your Benefit</div>
-    <div class="field"><label>Monthly benefit AT full retirement age (67) <span class="field-val" id="v-fra">$2200/mo</span></label><input type="range" id="s-fra" min="500" max="5000" step="50" value="2200" aria-label="Monthly benefit at FRA" oninput="syncSlider('fra',this.value,'$','/mo',true,false);calc()"><div class="field-hint">Find this on your SSA.gov "my Social Security" statement</div></div>
+    <div class="field"><label>Monthly benefit AT full retirement age (67) <span class="field-val" id="v-fra">$2200/mo</span></label><input type="range" id="s-fra" min="500" max="5000" step="50" value="2200" aria aria-label="Monthly benefit AT full retirement age (67)"-label="Monthly benefit at FRA" oninput="syncSlider('fra',this.value,'$','/mo',true,false);calc()"><div class="field-hint">Find this on your SSA.gov "my Social Security" statement</div></div>
     <div class="section-label">Compare</div>
-    <div class="field"><label>Claim at age <span class="field-val" id="v-early">62</span></label><input type="range" id="s-early" min="62" max="66" step="1" value="62" aria-label="Early claim age" oninput="syncSlider('early',this.value,'','',false,false);calc()"></div>
-    <div class="field"><label>vs. delay to age <span class="field-val" id="v-late">70</span></label><input type="range" id="s-late" min="67" max="70" step="1" value="70" aria-label="Delayed claim age" oninput="syncSlider('late',this.value,'','',false,false);calc()"></div>
+    <div class="field"><label>Claim at age <span class="field-val" id="v-early">62</span></label><input type="range" id="s-early" min="62" max="66" step="1" value="62" aria aria-label="Claim at age"-label="Early claim age" oninput="syncSlider('early',this.value,'','',false,false);calc()"></div>
+    <div class="field"><label>vs. delay to age <span class="field-val" id="v-late">70</span></label><input type="range" id="s-late" min="67" max="70" step="1" value="70" aria aria-label="vs. delay to age"-label="Delayed claim age" oninput="syncSlider('late',this.value,'','',false,false);calc()"></div>
   </div></div></div>
   <div class="results">
     <div class="metric-hero">
